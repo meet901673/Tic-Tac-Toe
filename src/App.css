@@ -1,0 +1,51 @@
+#root {
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+#gameboard{
+  display: flex;
+  list-style-type: none;
+  background-color: rgba(29, 23, 23, 0.5);
+  width: 500px;
+  height: auto;
+  justify-content: space-around;
+  padding: 10px 0;
+  margin: auto;
+}
+
+#gameboard ul{
+  list-style-type: none;
+  padding-inline-start: 0;
+}
+
+#gameboard ul li button{
+  width: 60px;
+  height: 60px;
+  font-size: 18px;
+  color: white;
+  border: 2px solid white;
+  margin: 10px 0;
+}
+
+button:disabled {
+  color: black;
+}
+
+.active{
+  border:2px solid black;
+}
+
+.winner{
+ color: rgb(223, 21, 45);
+  font-size: 25px;
+}
